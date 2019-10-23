@@ -2,7 +2,7 @@
 
 Esta es una prueba para aprender a utilizar markdown
 
-# 1 ENCABEZADOS #
+# 1. ENCABEZADOS #
 
 Esto es un h1
 =============
@@ -18,11 +18,13 @@ Esto es un h2
 >
 > De regreso al primer nivel.
 
-# LISTAS #
+# 3. LISTAS #
 - Rojo
 + Verde
 * Azul
 
 1. Numero1
 2. Numero2
-3. Numero5
+3. Numero3
+
+
