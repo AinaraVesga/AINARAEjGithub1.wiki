@@ -47,7 +47,7 @@ Este es un párrafo normal.
 <table>
     <tr>
         <td>Manzana</td>
-        <td>Persa</td>
+        <td>Pera</td>
     </tr>
 </table>
 
