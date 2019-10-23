@@ -10,3 +10,11 @@ Esto es un h2
 -------------
 # Esto es un h1 #
 ###### Esto es un h6 ######
+
+# 2. BLOCKQUOTES #
+> Este es el primer nivel de citado.
+>
+> > Este es un blockquote anidado.
+>
+> De regreso al primer nivel.
+
