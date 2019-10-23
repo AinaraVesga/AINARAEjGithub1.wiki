@@ -2,7 +2,7 @@
 
 Esta es una prueba para aprender a utilizar markdown
 
-## ENCABEZADOS ##
+# ENCABEZADOS #
 
 Esto es un h1
 =============
