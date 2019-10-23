@@ -19,10 +19,10 @@ Esto es un h2
 > De regreso al primer nivel.
 
 # LISTAS #
-* Rojo
-* Verde
-* Azul
-
 - Rojo
 + Verde
 * Azul
+
+1. Numero1
+2. Numero2
+5. Numero5
