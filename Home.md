@@ -39,3 +39,16 @@ _guión-bajo simple_
 **asteriscos dobles**
 
 __guión-bajo dobles__
+
+# 6. TABLAS DE html #
+
+Este es un párrafo normal.
+
+<table>
+    <tr>
+        <td>Manzana</td>
+        <td>Persa</td>
+    </tr>
+</table>
+
+Este es otro párrafo normal.
