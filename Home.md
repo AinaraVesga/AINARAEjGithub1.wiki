@@ -19,6 +19,6 @@ Esto es un h2
 > De regreso al primer nivel.
 
 # LISTAS #
-*Rojo
-*Verde
-*Azul
+* Rojo
+* Verde
+* Azul
