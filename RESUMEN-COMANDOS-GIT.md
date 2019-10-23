@@ -2,7 +2,7 @@
 ### git help ###
 >- Muestra una lista con los comandos más utilizados en GIT.
 >
-## git config --global ##
+### git config --global ###
 >- git config --global user.name "Name Surname": para establecer nuestro nombre
 >- git config --global user.email "email" : para establecer nuestro correo
 >
