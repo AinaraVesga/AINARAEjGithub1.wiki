@@ -2,9 +2,9 @@
 
 Esta es una prueba para aprender a utilizar markdown
 
-## TABLAS ##
-<table>
-    <tr>
-        <td>Foo</td>
-    </tr>
-</table>
+## ENCABEZADOS ##
+
+Esto es un h1
+=============
+Esto es un h2
+-------------
