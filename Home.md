@@ -22,6 +22,7 @@ Esto es un h2
 - Rojo
 + Verde
 * Azul
+* * Morado
 
 1. Numero1
 2. Numero2
