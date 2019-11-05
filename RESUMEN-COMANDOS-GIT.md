@@ -22,6 +22,7 @@
 >
 ### git commit -m "mensaje" ###
 >- Hace commit de los archivos que han sido modificados y GIT los está siguiendo.
+>- git commit --amend -m "nombre commit" : para cambiar el nombre al commit
 > 
 > ej. despues de un git add
 >
