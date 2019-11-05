@@ -12,4 +12,17 @@
 >
 > Una vez finalizado el merge, podemos borrar rama1
 
+## ERROR AL HACER PULL DEL GITHUB ##
+> Tenemos el repositorio en Github y en local
+>
+> En ambos tenemos un fichero llamado igual (ciudades.txt) pero con textos diferentes.
+>
+> Si ahora, desde el local, hacemos pull, surge un error en el merge.
+>- Abrimos el archivo en el repositorio local
+>- Borramos las lineas y letras que sobran y guardamos
+>- Hacemos commit y ya se finaliza el merge
+>
+> Ahora podemos hacer push para subir las modificaciones a GITHUB
+
+
 
