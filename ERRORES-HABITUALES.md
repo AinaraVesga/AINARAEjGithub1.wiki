@@ -1,6 +1,7 @@
 # ERRORES COMUNES #
 ## ERROR AL HACER MERGE DE DOS RAMAS ##
 > Tenemos dos ramas: master y rama1.
+>
 > Estamos en la rama1:
 >- Creamos un archivo llamado archivo1.txt, añadimos texto y acemos commit.
 >
